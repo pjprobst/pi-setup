@@ -4,6 +4,7 @@ sessions/
 trust.json
 npm/
 git/
+install/managed-install.json
 
 # Generated state and downloaded tools
 models-store.json

@@ -17,6 +17,8 @@
   "tuiMode": "fullscreen",
   "theme": "system",
   "extensionChangelogVersions": {
-    "{\"source\":\"npm:pi-better-math\",\"scope\":\"user\"}": "0.1.1"
+    "{\"source\":\"npm:pi-better-math\",\"scope\":\"user\"}": "0.1.1",
+    "{\"source\":\"npm:pi-web-access\",\"scope\":\"user\"}": "0.48.0",
+    "{\"source\":\"npm:pi-subagents\",\"scope\":\"user\"}": "0.90.0"
   }
 }
