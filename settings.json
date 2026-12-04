@@ -1,0 +1,22 @@
+{
+  "lastChangelogVersion": "1.8.0",
+  "defaultProvider": "openai-codex",
+  "defaultModel": "gpt-6.2-sol",
+  "packages": [
+    "npm:pi-better-math",
+    "npm:pi-web-access",
+    "npm:pi-subagents",
+    "npm:@latentminds/pi-quotas"
+  ],
+  "terminal": {
+    "imageWidthCells": 120,
+    "showTerminalProgress": false
+  },
+  "enableSkillCommands": false,
+  "defaultProjectTrust": "always",
+  "tuiMode": "fullscreen",
+  "theme": "system",
+  "extensionChangelogVersions": {
+    "{\"source\":\"npm:pi-better-math\",\"scope\":\"user\"}": "0.1.1"
+  }
+}

@@ -1,0 +1,20 @@
+# Credentials and machine-local state
+auth.json
+sessions/
+trust.json
+npm/
+git/
+
+# Generated state and downloaded tools
+models-store.json
+bin/
+
+# Local secrets
+.env
+.env.*
+!.env.example
+
+# Dependencies and OS files
+node_modules/
+*.log
+.DS_Store
