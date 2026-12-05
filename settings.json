@@ -12,7 +12,7 @@
     "imageWidthCells": 120,
     "showTerminalProgress": false
   },
-  "enableSkillCommands": false,
+  "enableSkillCommands": true,
   "defaultProjectTrust": "always",
   "tuiMode": "fullscreen",
   "theme": "system",
