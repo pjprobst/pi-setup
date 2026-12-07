@@ -1,14 +1,18 @@
 # Credentials and machine-local state
-auth.json
-sessions/
-trust.json
-npm/
-git/
-install/managed-install.json
+/auth.json
+/sessions/
+/trust.json
+/npm/
+/git/
+/install/
+/missions/
+/pi-subagents/
+/pi-web-access/
+/web-search-cache/
 
 # Generated state and downloaded tools
-models-store.json
-bin/
+/models-store.json
+/bin/
 
 # Local secrets
 .env

@@ -1,0 +1,18 @@
+{
+  "defaultProvider": "openai-codex",
+  "defaultModel": "gpt-6.2-sol",
+  "packages": [
+    "npm:pi-better-math@0.1.1",
+    "npm:pi-web-access@0.48.0",
+    "npm:pi-subagents@0.90.0",
+    "npm:@latentminds/pi-quotas@0.5.0"
+  ],
+  "terminal": {
+    "imageWidthCells": 120,
+    "showTerminalProgress": false
+  },
+  "enableSkillCommands": true,
+  "defaultProjectTrust": "always",
+  "tuiMode": "fullscreen",
+  "theme": "system"
+}
