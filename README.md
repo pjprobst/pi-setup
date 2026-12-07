@@ -14,7 +14,7 @@ cd ~/src/pi-setup
 ./bootstrap.sh --apply      # Install and back up anything replaced
 ```
 
-## How to ave changes you make in Pi
+## How to save changes you make in Pi
 
 Edits in the three linked directories already show up in the checkout. Use `~/.pi/agent/agents/` (or the repo's `agents/`) for new subagents. If Pi creates an agent Markdown file directly in `~/.agents/`, or you change live Pi settings, run:
 
